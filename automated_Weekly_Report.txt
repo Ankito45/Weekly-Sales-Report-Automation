@@ -1,0 +1,5 @@
+/AutomatedWeeklyReport/
+   ├─ sales_data.xlsx         # Input file (replace with your data)
+   ├─ weekly_report.py        # Main Python script
+   ├─ WeeklyReportMacro.xlsm  # Excel macro-enabled report
+   ├─ README.txt              # Project instructions
